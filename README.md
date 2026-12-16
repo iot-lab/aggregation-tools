@@ -1,8 +1,8 @@
 IoT-Lab Aggregation tools
 =========================
 
-[![CI](https://github.com/iot-lab/aggregation-tools/workflows/CI/badge.svg)](https://github.com/iot-lab/aggregation-tools/actions?query=workflow%3ACI+branch%3Amaster)
-[![codecov](https://codecov.io/gh/iot-lab/aggregation-tools/branch/master/graph/badge.svg)](https://codecov.io/gh/iot-lab/aggregation-tools)
+[![CI](https://github.com/iot-lab/aggregation-tools/workflows/CI/badge.svg)](https://github.com/iot-lab/aggregation-tools/actions?query=workflow%3ACI+branch%3Amain)
+[![codecov](https://codecov.io/gh/iot-lab/aggregation-tools/branch/main/graph/badge.svg)](https://codecov.io/gh/iot-lab/aggregation-tools)
 
 Tools that allow aggregating data results from many nodes at a time.
 It connects to several tcp connections and handle the received data.
@@ -120,4 +120,3 @@ Or run it on the frontend and pipe its output:
 
     # Connect the output to your PC wireshark
     you@yourpc $ ssh <user>@<site> 'sniffer_aggregator -o -' | wireshark -k -i -
-
