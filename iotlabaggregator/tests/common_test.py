@@ -109,6 +109,6 @@ class TestCommonFunctions(unittest.TestCase):
                 experiment_id=None,
                 nodes_list=(),
             )
-        self.assertIn(
-            "Register your login:password using `iotlab-auth`", stderr.getvalue()
-        )
+        # The wording of the iotlabcli message changes between versions
+        self.assertIn("HTTP Error 401: Unauthorized", stderr.getvalue())
+        self.assertIn("`iotlab-auth", stderr.getvalue())
